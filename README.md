@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently pursuing B.Tech <br>👯 I’m looking to collaborate on Coding<br>🤝 I’m looking for help with Web Development<br>🌱 I’m currently learning Python<br>💬 Ask me about coding<br>⚡ Fun fact : Music is my go-to productivity booster
+ Hi, I am Christy Varghese<br>🔭 I’m currently pursuing B.Tech <br>👯 I’m looking to collaborate on Coding<br>🤝 I’m looking for help with Web Development<br>🌱 I’m currently learning Python<br>💬 Ask me about coding<br>⚡ Fun fact : Music is my go-to productivity booster
 
 
 ## 🌐 Socials:
@@ -25,4 +25,3 @@
 [![](https://visitcount.itsvg.in/api?id=christyvarghesetech&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
--->
